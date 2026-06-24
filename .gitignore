@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+
+# Last.fm dataset — downloaded at runtime from GroupLens (non-commercial license)
+data/raw/
+
+# Generated artifacts (keep the small eval results the app dashboard reads)
+data/processed/*
+!data/processed/evaluation_results.csv
+
+# Slide-build scratch
+slides/*.jpg
+slides/deck.pdf

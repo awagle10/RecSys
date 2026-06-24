@@ -1,0 +1,8 @@
+# Recommender Systems — Individual Project
+# ESADE MAPO_008019 · Last.fm HetRec 2011 · Python 3.13
+pandas>=2.2
+numpy>=2.0
+scikit-learn>=1.5
+scikit-surprise>=1.1.5
+streamlit>=1.50
+plotly>=6.0
