@@ -6,3 +6,4 @@ scikit-learn>=1.5
 scikit-surprise>=1.1.5
 streamlit>=1.50
 plotly>=6.0
+matplotlib>=3.8        # required by the dashboard's styled table (background_gradient)
